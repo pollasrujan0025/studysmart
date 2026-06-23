@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySmart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>📚 StudySmart</h1>
+
+        <button onclick="toggleDarkMode()">
+            🌙 Dark Mode
+        </button>
+    </nav>
+
+    <section class="hero">
+
+        <h2>Plan Your Studies Smarter</h2>
+
+        <input type="text" id="subject" placeholder="Enter Subject">
+
+        <br><br>
+
+        <input type="date" id="examDate">
+
+        <br><br>
+
+        <button onclick="addSubject()">Add Subject</button>
+
+        <h3>Your Subjects</h3>
+
+        <input
+            type="text"
+            id="searchBox"
+            placeholder="Search Subject"
+            onkeyup="searchSubject()">
+
+        <br><br>
+
+        <ul id="subjectList"></ul>
+
+        <h3>Study Progress</h3>
+
+        <input type="number" id="progress" placeholder="Enter Progress %">
+
+        <br><br>
+
+        <button onclick="updateProgress()">Update Progress</button>
+
+        <h2 id="progressText">Progress: 0%</h2>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <h3>Motivational Quote</h3>
+
+        <p id="quoteText">
+            Success is the sum of small efforts repeated daily.
+        </p>
+
+        <button onclick="generateQuote()">
+            New Quote
+        </button>
+
+    </section>
+
+    <script src="script.js"></script>
+
+
+
+<h3>Study Timer</h3>
+
+<h2 id="timer">25:00</h2>
+
+<button onclick="startTimer()">Start Timer</button>
+<button onclick="resetTimer()">Reset</button>
+
+<footer>
+    <p>© 2026 StudySmart | Developed by Polla Srujan Kumar</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+<script src="script.js"></script>
+
+</body>
+</html>
